@@ -1,0 +1,170 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#3a0e11" />
+    <title>Checkout | YSL Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body class="static-shop-page">
+
+<header class="site-header">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a href="index.html" class="logo">YVES SAINT LAURENT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="nav-links">
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#makeup">Makeup</a>
+                    <a href="index.html#fregrance">Fragrance</a>
+                    <a href="index.html#contact">Contact Us</a>
+                    <a href="signup.html">Sign Up</a>
+                    <a href="login.html">Log In</a>
+                    <a href="favorites.html">Favorites</a>
+                    <a href="cart.html">Cart</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="container static-form-page py-5">
+      <p class="eyebrow">YSL BEAUTY</p>
+      <h1 class="static-page-title">Checkout</h1>
+
+      <div id="checkout-root" class="checkout-layout">
+        <div id="checkout-form-card" class="checkout-card checkout-form-card">
+          <form id="checkout-form" novalidate>
+            <section class="checkout-section">
+              <h2 class="form-section-title">Contact Information</h2>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label class="form-label" for="checkout-full-name">Full Name *</label>
+                  <input class="form-control" type="text" id="checkout-full-name" name="fullName" autocomplete="name" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-email">Email Address *</label>
+                  <input class="form-control" type="email" id="checkout-email" name="email" autocomplete="email" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-phone">Phone Number *</label>
+                  <input class="form-control" type="tel" id="checkout-phone" name="phone" autocomplete="tel" required />
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-section">
+              <h2 class="form-section-title">Delivery Information</h2>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-country">Country *</label>
+                  <input class="form-control" type="text" id="checkout-country" name="country" autocomplete="country-name" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-city">City *</label>
+                  <input class="form-control" type="text" id="checkout-city" name="city" autocomplete="address-level2" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-area">Area *</label>
+                  <input class="form-control" type="text" id="checkout-area" name="area" autocomplete="address-level3" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-street">Street Address *</label>
+                  <input class="form-control" type="text" id="checkout-street" name="street" autocomplete="street-address" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-building">Building Number *</label>
+                  <input class="form-control" type="text" id="checkout-building" name="building" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="checkout-apartment">Apartment Number (optional)</label>
+                  <input class="form-control" type="text" id="checkout-apartment" name="apartment" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="checkout-instructions">Additional Delivery Instructions (optional)</label>
+                  <textarea class="form-control" id="checkout-instructions" name="instructions" rows="3" placeholder="e.g. Call on arrival, leave with reception"></textarea>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-section">
+              <h2 class="form-section-title">Payment Method</h2>
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="cod" />
+                  <span class="payment-option-label">Cash on Delivery</span>
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="card" />
+                  <span class="payment-option-label">Card Payment (Front-End Simulation)</span>
+                </label>
+              </div>
+
+              <div id="card-fields" class="card-fields" style="display:none;">
+                <p class="static-action-note card-sim-note">Simulation only. No real payment is processed. Do not enter real card details; any card number entered is validated in the browser only and is not stored.</p>
+                <div class="row g-3 mt-1">
+                  <div class="col-12">
+                    <label class="form-label" for="card-name">Name on Card *</label>
+                    <input class="form-control" type="text" id="card-name" data-card-field="true" autocomplete="cc-name" />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="card-number">Card Number *</label>
+                    <input class="form-control" type="text" id="card-number" data-card-field="true" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="23" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="card-expiry">Expiry Date (MM/YY) *</label>
+                    <input class="form-control" type="text" id="card-expiry" data-card-field="true" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="card-cvv">CVV *</label>
+                    <input class="form-control" type="password" id="card-cvv" data-card-field="true" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4" />
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <p id="checkout-message" class="ysl-inline-msg" style="display:none;" aria-live="polite"></p>
+            <button type="submit" class="btn btn-gold w-100 mt-3">Confirm Order</button>
+          </form>
+        </div>
+
+        <aside class="checkout-card checkout-summary-card" aria-label="Order summary">
+          <h2 class="form-section-title">Order Summary</h2>
+          <div id="checkout-summary-items" class="checkout-summary-items">
+            <!-- Rendered by app.js -->
+          </div>
+          <div class="checkout-totals">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="checkout-subtotal">$0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Delivery Fee</span>
+              <span id="checkout-delivery">$15.00</span>
+            </div>
+            <div class="summary-row summary-row-total">
+              <span>Total</span>
+              <span id="checkout-total">$15.00</span>
+            </div>
+          </div>
+          <p class="summary-note">Flat delivery fee of $15.00 applies to all orders.</p>
+          <a href="cart.html" class="text-link d-inline-block mt-3">← Back to Cart</a>
+        </aside>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js?v=3"></script>
+  </body>
+</html>
+
+
+
